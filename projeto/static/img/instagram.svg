@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="instaGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#feda75"></stop>
+      <stop offset="25%" stop-color="#fa7e1e"></stop>
+      <stop offset="50%" stop-color="#d62976"></stop>
+      <stop offset="75%" stop-color="#962fbf"></stop>
+      <stop offset="100%" stop-color="#4f5bd5"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" rx="120" ry="120" fill="url(#instaGradient)"></rect>
+
+  <!-- Camera outline -->
+  <rect x="128" y="128" width="256" height="256" rx="80" ry="80" fill="none" stroke="white" stroke-width="32"></rect>
+
+  <!-- Lens -->
+  <circle cx="256" cy="256" r="64" fill="none" stroke="white" stroke-width="32"></circle>
+
+  <!-- Small circle -->
+  <circle cx="352" cy="160" r="20" fill="white"></circle>
+</svg>

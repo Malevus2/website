@@ -1,0 +1,7 @@
+<svg width="512" height="512" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="448" height="512" rx="60" fill="#0A66C2"></rect>
+
+  <!-- "in" text -->
+  <path fill="#ffffff" d="M100 180h60v200h-60V180zm30-90c-20 0-36 16-36 36s16 36 36 36 36-16 36-36-16-36-36-36zm90 90h58v28h1c8-15 28-31 58-31 62 0 73 41 73 94v109h-60V284c0-23 0-53-32-53-32 0-37 25-37 51v98h-60V180z"></path>
+</svg>
