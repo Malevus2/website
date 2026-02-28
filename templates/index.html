@@ -13,14 +13,17 @@
     <nav>
         <ul>
             <li>
-                <a href="% url 'dash' %"> sobre mim</a>
+                <a href="{%url 'dash'%}"> Dashboard</a>
             </li>
             <li>
-                <a href=""> projetos </a>
+                <a href="{%url 'project'%}"> projetos </a>
             </li>
             
                 <li>
-                    <a href="%url  %"> contato </a>
+                    <a href="{%url 'contact' %}"> contato </a>
+                </li>
+                <li>
+                    <a href="{%url 'cadastroNotas' %}" > cadastro </a>
                 </li>
            
         </ul>

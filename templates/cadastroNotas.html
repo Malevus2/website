@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Livro</title>
+</head>
+<body>
+
+    <h2>Cadastrar Livro</h2>
+
+    <form method="post" action="{% url 'cadastroNotas'%}">
+        <!-- Em Django, não esqueça do CSRF -->
+        {% csrf_token %}
+
+        <label for="nome_livro">Nome:</label><br>
+        <input type="text" id="nome_aluno" name="nome_aluno" required><br><br>
+
+        <label for="data_publicacao">nota:</label><br>
+        <input type="text" id="nota" name="nota" required><br><br>
+
+        <button type="submit">Salvar</button>
+    </form>
+
+
+</body>
+</html>
