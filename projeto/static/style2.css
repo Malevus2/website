@@ -1,0 +1,101 @@
+/* Reset e Fundo */
+body {
+    background-color:rgb(255, 255, 255);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container Principal */
+.contact-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+   flex-direction: column;
+}
+
+h2 {
+    color: #2d3436;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-align: center; /* Só o título fica no centro */
+}
+
+/* Grupos de Input */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #09c3f1fd;
+    font-size: 14px;
+    font-weight: 500;
+    width: 100%;
+    max-width: 400px;
+    text-align: left; /* Mantém o texto da label alinhado à esquerda do cilindro */
+}
+.input-group input {
+    width: 100%;
+    max-width: 400px;
+    height: 55px;
+    background-color: #f0f0f0; /* Um cinza leve para aparecer na tela branca */
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    padding: 0 25px;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+button[type="submit"] {
+display: inline-block;
+padding: 14px 40px;
+background: linear-gradient(135 deg, #00b894 0%, #00cec9 100%);
+color: rgb(0, 0, 0);
+border: none;
+border-radius: 30px;
+font-size: 16px;
+font-weight: 700;
+text-transform: uppercase;
+cursor: pointer;
+box-shadow: 0 4px 15px rgba(16, 175, 238, 0.493);
+transition: all 0.3 ease;
+outline: none;
+}
+button[type ="submit" ]:hover{
+    background: linear-gradient(135deg,#00cec9 0%, #00b894 100%);
+    box-shadow: 0 6px 20px rgba(0,184, 148, 0.5)
+    
+    
+}
+button[type="submit"]:active{
+    transform: translateY(1px);
+    box-shadow: 0 2px 10px rgba(0,184, 148, 0.3);
+}
+.input-group input{
+    width: 100%;
+    height: 100%;
+    background: transparent gray;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    color: blue;
+    padding: 20px 45px 20px 20px;
+    cursor: pointer;
+    box-shadow: 2px 4px 12px rgba(75, 76, 77, 0.493);
+}
+input {
+    display: block;       
+    margin-left: 0;       
+    margin-right: auto;   
+    text-align: left;     /* Garante que o texto interno comece da esquerda */
+}

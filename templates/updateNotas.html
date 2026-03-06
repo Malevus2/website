@@ -1,16 +1,9 @@
-<form method="POST" action="{% url 'updateNotas' nota.id %}">
-  {% csrf_token %}
-   
- 
-  <div class="mb-3">
-    <label>Nome</label>
-    <input type="text" name="nome_aluno" value="{{ nota.nome_aluno }}" class="form-control">
-  </div>
 
-  <div class="mb-3">
-    <label>Nota</label>
-    <input type="number" step="0.01" name="nota" value="{{ nota.nota }}" class="form-control">
-  </div>
-
-  <button type="submit" class="btn btn-primary">Atualizar</button>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="nome_aluno" value="{{ nota.nome_aluno }}">
+    <br>
+    <input type="text" name="telefone" value="{{ nota.telefone }}">
+    <br>
+    <button type="submit">Salvar</button>
 </form>

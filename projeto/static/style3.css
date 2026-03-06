@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body.container {
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #1a1a1a;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.table {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden; /* Garante que as bordas arredondadas funcionem */
+    border-collapse: collapse;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.table thead {
+    background-color: #6c5ce7; /* Roxo moderno */
+    color: white;
+}
+
+.table th, .table td {
+    padding: 18px 20px;
+    text-align: left;
+    border: none;
+}
+
+.table th {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Efeito de listras (Zebra) */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fafbff;
+}
+
+.table-striped tbody tr:hover {
+    background-color: #f1efff; /* Efeito hover suave */
+    transition: 0.2s;
+}
+
+/* Coluna de Ações */
+td:last-child {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start;
+}
+
+/* Link de Excluir (Lixeira) */
+a[href*="deleteNotas"] svg {
+    color: #ff7675;
+    transition: 0.3s;
+}
+
+a[href*="deleteNotas"]:hover svg {
+    color: #d63031;
+    transform: scale(1.2);
+}
+
+/* Link de Editar (Seta de atualizar) */
+a[href*="updateNotas"] svg {
+    color: #00cec9;
+    transition: 0.3s;
+}
+
+a[href*="updateNotas"]:hover svg {
+    color: #00b894;
+    transform: scale(1.2);
+}
+
+/* Estilo para quando a lista estiver vazia */
+.table td[colspan="2"] {
+    text-align: center;
+    color: #b2bec3;
+    font-style: italic;
+    padding: 40px;
+}

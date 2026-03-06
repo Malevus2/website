@@ -1,11 +1,10 @@
 from django.db import models
 
 class Notas(models.Model):
-    nome_aluno = models.CharField(max_length=250)
-    nota = models.DecimalField(max_digits=5,decimal_places=2)
-
+    nome_aluno = models.CharField(max_length=100)
+    telefone = models.CharField(max_length=20) # Aceita (71) 99999-9999
     
-    def __str__(self):
+    def _str_(self):
         return self.nome_aluno
 
 

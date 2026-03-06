@@ -1,26 +1,31 @@
+{%load static %}
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Cadastrar Livro</title>
+    <title>cadastro</title>
+    <link rel="stylesheet" href="{% static  'style2.css' %}">
 </head>
 <body>
+    <div class="contact-container">
+        <h2>Entre em Contato</h2>
+        <form method="post" action="{% url 'cadastroNotas' %}">
+            {% csrf_token %}
+            
+            <div class="input-group">
+                <label for="nome_aluno">Seu Nome:</label>
+                <input type="text" id="nome_aluno" name="nome_aluno" required placeholder="Digite seu nome completo">
+            </div>
 
-    <h2>Cadastrar Livro</h2>
+            <div class="input-group">
+                <label>Número de telefone:</label>
+                <input type="text" name="telefone" placeholder="(71) 98888-8888" required>
+            </div>
 
-    <form method="post" action="{% url 'cadastroNotas'%}">
-        <!-- Em Django, não esqueça do CSRF -->
-        {% csrf_token %}
+            <button type="submit">Enviar Contato</button>
 
-        <label for="nome_livro">Nome:</label><br>
-        <input type="text" id="nome_aluno" name="nome_aluno" required><br><br>
-
-        <label for="data_publicacao">nota:</label><br>
-        <input type="text" id="nota" name="nota" required><br><br>
-
-        <button type="submit">Salvar</button>
-    </form>
-
-
+            </div>
+        </form>
+    </div>
 </body>
 </html>
